@@ -1,4 +1,4 @@
-package software.ulpgc.kata5.architecture;
+package software.ulpgc.kata6.architecture;
 
 import java.util.HashMap;
 import java.util.Map;
